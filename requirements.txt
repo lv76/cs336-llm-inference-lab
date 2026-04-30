@@ -1,0 +1,17 @@
+# Core deep learning
+torch
+
+# Numerical utilities
+numpy
+
+# Progress bar for training loops
+tqdm
+
+# Testing
+pytest
+
+# Tensor shape manipulation, useful for attention / KV cache / FlashAttention prototypes
+einops
+
+# Plotting / profiling visualization, optional but useful later
+matplotlib
